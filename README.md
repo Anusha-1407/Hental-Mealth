@@ -35,7 +35,8 @@ Architecture and workflow
    
                              ↓                                                        |
 5. Analysis Engine (Regex+Heuristics) Checks content against 5 dark pattern signatures.
-   
+
+                                                                                      |
                                                                                        
                              ↓
                                                                                       |    
@@ -44,7 +45,7 @@ Architecture and workflow
                                                                                       |
                              ↓
                                                                                       |
-8. Report Rendered Back to user (Simple Summary for every flag and final score)
+8. Report Rendered Back to user (Simple Summary for every flag and final score)       |
              -----------|
 
 **Deception Risk Score Formula**
