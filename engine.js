@@ -21,7 +21,7 @@ function findMatches(text, patterns) {
 
 function detectFalseUrgency(html,text) {
     const patterns = [
-        {regex: /\bhurry\b/i/, label: "Uses urgency word 'hurry'" },
+        { regex: /\bhurry\b/i, label: "Uses urgency word 'hurry'" },
         {regex: /offer ends? in/i, label: "Countdown-style phrase ('offer ends in'" },
         {regex: /only \d+\s*(left|remaining|in stock)/i, label: "Fake scarcity ('only X left')" },
         {regex: /limited time (only|offer)/i, label: "Limited time pressure phrase" },
