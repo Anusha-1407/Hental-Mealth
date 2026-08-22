@@ -47,7 +47,7 @@ Architecture and workflow
                                                                                       |
 6. Report Rendered Back to user (Simple Summary for every flag and final score)
        
-                                                                            ----------|
+                             ↓--------------------------------------------------------|
 
 **Deception Risk Score Formula**
 Each matched pattern adds weighted points, capped at 100:
