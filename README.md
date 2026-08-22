@@ -23,16 +23,31 @@ Proposed Solution:
 
 Architecture and workflow 
 1. User (Browser) Pastes HTML/text or picks a demo site.
-                             ↓
+
+    ↓
+   
 2. Frontend (React) Sends input to backend for scanning
+   
                              ↓
-3. Backend (Node.js+Express) Recieves request, calls analysis engine <---------------------|  
-                             ↓                                                             |
-4. Analysis Engine (Regex+Heuristics) Checks content against 5 dark pattern signatures.    |
-                             ↓                                                             |    
-5. Risk Scorer (Weighted scoring) Sums matched flags into a 0-100 score.                   |
-                             ↓                                                             |
-6. Report Rendered Back to user (Simple Summary for every flag and final score)------------|
+   
+3. Backend (Node.js+Express) Recieves request, calls analysis engine
+   <---------------------|
+   
+                             ↓
+                                                         |
+4. Analysis Engine (Regex+Heuristics) Checks content against 5 dark pattern signatures.
+       |
+   
+                             ↓
+                                                            |    
+5. Risk Scorer (Weighted scoring) Sums matched flags into a 0-100 score.
+                   |
+   
+                             ↓
+   
+                                                                |
+6. Report Rendered Back to user (Simple Summary for every flag and final score)
+   ------------|
 
 **Deception Risk Score Formula**
 Each matched pattern adds weighted points, capped at 100:
