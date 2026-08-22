@@ -33,18 +33,21 @@ Architecture and workflow
 3. Backend (Node.js+Express) Recieves request, calls analysis engine
    <---------------------|
    
-                             ↓                                      |
+                             ↓
+                         |
 4. Analysis Engine (Regex+Heuristics) Checks content against 5 dark pattern signatures.
 
-                                                                    |
+                         |
                              ↓
-                                                                    |    
-6. Risk Scorer (Weighted scoring) Sums matched flags into a 0-100 score.
 
-                                                                    |
+                         |    
+5. Risk Scorer (Weighted scoring) Sums matched flags into a 0-100 score.
+   
+                         |
                              ↓
-                                                                    |
-8. Report Rendered Back to user (Simple Summary for every flag and final score)
+
+                         |
+6. Report Rendered Back to user (Simple Summary for every flag and final score)
              ------------|
 
 **Deception Risk Score Formula**
