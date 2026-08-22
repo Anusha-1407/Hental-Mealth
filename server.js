@@ -37,5 +37,5 @@ app.post("/api/scan",(req,res)=> {
 
 app.listen(PORT,()=> {
     console.log(`\n the dark pattern auditor is running !`);
-    console.log('  Open http://localhost:${PORT} in your browser\n');
+    console.log(`Open http://localhost:${PORT} in your browser\n`);
 });
