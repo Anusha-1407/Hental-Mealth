@@ -9,7 +9,7 @@ E-commerce platforms and digital services increasingly rely on **Dark Patterns**
 3.**Forced Continuity**-Free trials that quietly convert into paid subscriptions with no clear opt out.
 4.**Pre Checked Boxes**-Consent toggles pre selected to opt users into things they never chose.
 
-These patterns bypass truly informed consent.India's **CCPA Guidlines for Prevention and Regulation of Dark Patterns (2023)** now legally prohibit 13 such patterns and have already resulted in fines against platforms for hidden fees and default add ons.Yet **no consumer facing tool checks a webpage for these before a user clicks "Buy".**
+These patterns bypass truly informed consent. India's **CCPA Guidlines for Prevention and Regulation of Dark Patterns (2023)** now legally prohibit 13 such patterns and have already resulted in fines against platforms for hidden fees and default add ons.Yet **no consumer facing tool checks a webpage for these before a user clicks "Buy".**
 
 
 Proposed Solution:
