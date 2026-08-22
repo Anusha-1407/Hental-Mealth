@@ -1,0 +1,14 @@
+{
+    "name": "dark pattern auditor backend",
+    "version": "1.0.0",
+    "description": "backend+detection engine for the dark pattern auditor",
+    "main": "server.js",
+    "scripts": 
+    {
+      "start": "node server.js"
+    },
+      "dependencies": 
+      {
+      "express": "^4.22.2"
+      }
+}
